@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>Open source telescopes you can 3D print and build yourself.</strong><br>
+  <strong>Free telescope designs you can 3D print and build yourself.</strong><br>
   From Guelph, Ontario.
 </p>
 
@@ -20,7 +20,7 @@
 
 ---
 
-Ten Telescopes started when I designed and built a telescope for my niece. It worked so well that I decided to make a library of ten of the same scopes to loan out. People loved them, so I released the designs as open source, and it just got completely out of control from there. Now there are free designs anyone can print, a lending library in Guelph, and thirty Skyward 200s built for the Young Galileos program.
+Ten Telescopes started when I designed and built a telescope for my niece. It worked so well that I decided to make a library of ten of the same scopes to loan out. People loved them, so I released the designs free for anyone to build, and it just got completely out of control from there. Now there are free designs anyone can print, a lending library in Guelph, and thirty Skyward 200s built for the Young Galileos program.
 
 One of the things I love most about these scopes is that they're forever upgradeable. A Skyward can start out as a visual telescope, become an Astrograph for astrophotography later, and go back to visual again.
 
@@ -60,4 +60,4 @@ One of the things I love most about these scopes is that they're forever upgrade
 - **Ask questions and share your build** on [Discord](https://discord.gg/kwv2z3wfGd).
 - **Rather not source the parts?** Optics and hardware kits are at [tundra3d.ca](https://tundra3d.ca/?utm_source=github&utm_medium=referral&utm_campaign=profile).
 
-All designs are licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). For commercial inquiries: admin@tentelescopes.com
+All telescope and focuser designs are licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to build and modify for non-commercial use. The Push-To app code is MIT. For commercial inquiries: admin@tentelescopes.com
