@@ -56,7 +56,7 @@ One of the things I love most about these scopes is that they're forever upgrade
 
 ## Get involved
 
-- **Build one.** Each design has free STL files and build videos.
+- **Build one.** Each design has free STL files and build videos. Download every printed part in one zip: [Skyward 150 Compact](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip), [Skyward 200 Visual](https://github.com/TenTelescopes/Skyward200/releases/latest/download/Skyward_200_Visual_STL_Files.zip) or the [2 Inch Focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_STL_Files.zip). Each project's page has the manuals and the other versions.
 - **Ask questions and share your build** on [Discord](https://discord.gg/kwv2z3wfGd).
 - **Rather not source the parts?** Optics and hardware kits are at [tundra3d.ca](https://tundra3d.ca/?utm_source=github&utm_medium=referral&utm_campaign=profile).
 
