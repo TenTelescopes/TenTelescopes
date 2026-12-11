@@ -41,7 +41,7 @@ One of the things I love most about these scopes is that they're forever upgrade
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser"><img src="images/focuser-on-astrograph.jpg" alt="Close-up of the 3D printed Ten Telescopes 2 inch focuser on a Skyward 200 Astrograph, driven by a red electronic autofocuser"></a>
+      <a href="https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser"><img src="images/focuser.jpg" alt="The 3D printed Ten Telescopes 2 inch focuser in black on a red Skyward tube, with a red electronic autofocuser"></a>
       <h3><a href="https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser">2 Inch Focuser</a></h3>
       A heavy duty 3D printed Crayford focuser with a 9:1 fine focus, ready for an electronic auto focuser.
     </td>
