@@ -31,12 +31,12 @@ One of the things I love most about these scopes is that they're forever upgrade
     <td width="50%" valign="top">
       <a href="https://github.com/TenTelescopes/Skyward150"><img src="images/skyward150-candy-floss.jpg" alt="Terry looking over Candy Floss, a pink and mint Skyward 150, in the workshop"></a>
       <h3><a href="https://github.com/TenTelescopes/Skyward150">Skyward 150</a></h3>
-      Our first Skyward. A 150 mm f/5 Newtonian in two versions: visual on a tripod, good for the Moon, planets, star clusters and Messier objects, or the Skyward 150 Astrograph for astrophotography. Supports are built into the files, so you don't have to worry about them.
+      Our first Skyward. A 150 mm f/5 Newtonian in two versions: visual on a tripod, good for the Moon, planets, star clusters and Messier objects, or the Skyward 150 Astrograph (alpha) for astrophotography. Supports are built into the files, so you don't have to worry about them.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/TenTelescopes/Skyward200"><img src="images/skyward200-build-event.jpg" alt="Working on a Skyward 200 tube at a build event, with a finished Skyward 200 behind"></a>
       <h3><a href="https://github.com/TenTelescopes/Skyward200">Skyward 200</a></h3>
-      The big brother. A 200 mm f/4 Newtonian in two versions: visual on a Dobsonian rocker box and tripod, or the Skyward 200 Astrograph for astrophotography.
+      The big brother. A 200 mm f/4 Newtonian in two versions: visual on a Dobsonian rocker box and tripod, or the Skyward 200 Astrograph (alpha) for astrophotography.
     </td>
   </tr>
   <tr>
