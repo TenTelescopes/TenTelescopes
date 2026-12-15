@@ -46,10 +46,10 @@ One of the things I love most about these scopes is that they're forever upgrade
       A heavy duty 3D printed Crayford focuser with a 9:1 fine focus, ready for an electronic auto focuser.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/TenTelescopes/skyward-pushto"><img src="images/skyward-pushto-three-screens.jpg" alt="Three Skyward Push-To screens: picking what to do, tonight's best targets, and the eyepiece preview"></a>
-      <h3><a href="https://github.com/TenTelescopes/skyward-pushto">Skyward Push-To</a></h3>
+      <a href="https://github.com/TenTelescopes/ten-push"><img src="images/ten-push-three-screens.jpg" alt="Three Ten Push screens: picking what to do, tonight's best targets, and which way to push"></a>
+      <h3><a href="https://github.com/TenTelescopes/ten-push">Ten Push</a></h3>
       A phone app that rides on a Skyward and tells you which way to push to find your target. Runs offline on the phone.<br><br>
-      <a href="https://tentelescopes.github.io/skyward-pushto/">Try it on a phone</a> · <a href="https://www.tentelescopes.com/post/testers-wanted-the-skyward-push-to-app">Testers wanted</a>
+      <a href="https://push.tentelescopes.com/">Try it on a phone</a> · <a href="https://www.tentelescopes.com/post/testers-wanted-the-skyward-push-to-app">Testers wanted</a>
     </td>
   </tr>
 </table>
