@@ -48,7 +48,7 @@ One of the things I love most about these scopes is that they're forever upgrade
     <td width="50%" valign="top">
       <a href="https://github.com/TenTelescopes/ten-push"><img src="images/ten-push-three-screens.jpg" alt="Three Ten Push screens: picking what to do, tonight's best targets, and which way to push"></a>
       <h3><a href="https://github.com/TenTelescopes/ten-push">Ten Push</a></h3>
-      A phone app that rides on a Skyward and tells you which way to push to find your target. Runs offline on the phone.<br><br>
+      A phone app that rides on your telescope and tells you which way to push to find your target. Made for the Skywards, and works on any telescope with a phone attached. Runs offline on the phone.<br><br>
       <a href="https://push.tentelescopes.com/">Try it on a phone</a> · <a href="https://www.tentelescopes.com/post/testers-wanted-the-skyward-push-to-app">Testers wanted</a>
     </td>
   </tr>
@@ -60,4 +60,4 @@ One of the things I love most about these scopes is that they're forever upgrade
 - **Ask questions and share your build** on [Discord](https://discord.gg/kwv2z3wfGd).
 - **Rather not source the parts?** Optics and hardware kits are at [tundra3d.ca](https://tundra3d.ca/?utm_source=github&utm_medium=referral&utm_campaign=profile).
 
-All telescope and focuser designs are licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to build and modify for non-commercial use. The Push-To app code is MIT. For commercial inquiries: admin@tentelescopes.com
+All telescope and focuser designs are licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to build and modify for non-commercial use. The Ten Push app code is MIT. For commercial inquiries: admin@tentelescopes.com
