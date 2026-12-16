@@ -15,6 +15,8 @@
   <a href="https://www.youtube.com/@TenTelescopes">YouTube</a> ·
   <a href="https://discord.gg/kwv2z3wfGd">Discord</a> ·
   <a href="https://www.instagram.com/tentelescopes">Instagram</a> ·
+  <a href="https://makerworld.com/en/@user_2302316224">MakerWorld</a> ·
+  <a href="https://www.printables.com/@TinnMann_5859378/models">Printables</a> ·
   <a href="https://tundra3d.ca/?utm_source=github&utm_medium=referral&utm_campaign=profile">Kits</a>
 </p>
 
