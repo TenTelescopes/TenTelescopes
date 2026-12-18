@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Ten Telescopes designs telescopes you 3D print and build yourself, with the manuals and lessons to build one, a phone app that shows where to point it, and a community to learn with.</strong><br>
-  From Guelph, Ontario. Start here: <a href="https://www.tentelescopes.com/?utm_source=github&utm_medium=referral&utm_campaign=start_here">tentelescopes.com</a>
+  From Guelph, Ontario. Start here: <a href="https://www.tentelescopes.com/start-here?utm_source=github&utm_medium=referral&utm_campaign=start_here">tentelescopes.com</a>
 </p>
 
 <p align="center">
