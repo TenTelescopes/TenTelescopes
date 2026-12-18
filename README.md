@@ -51,7 +51,7 @@ One of the things I love most about these scopes is that they're forever upgrade
       <a href="https://github.com/TenTelescopes/ten-push"><img src="images/ten-push-three-screens.jpg" alt="Three Ten Push screens: picking what to do, tonight's best targets, and which way to push"></a>
       <h3><a href="https://github.com/TenTelescopes/ten-push">Ten Push</a></h3>
       A phone app that rides on your telescope and tells you which way to push to find your target. Made for the Skywards, and works on any telescope with a phone attached. Runs offline on the phone.<br><br>
-      <a href="https://push.tentelescopes.com/">Try it on a phone</a> · <a href="https://www.tentelescopes.com/post/testers-wanted-the-skyward-push-to-app">Testers wanted</a>
+      <a href="https://push.tentelescopes.com/">Try it on a phone</a> · <a href="https://discord.gg/kwv2z3wfGd">Beta feedback on Discord</a>
     </td>
   </tr>
 </table>
