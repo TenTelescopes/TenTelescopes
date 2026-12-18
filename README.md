@@ -75,7 +75,7 @@ One of the things I love most about these scopes is that they're forever upgrade
 
 ## Teaching with it
 
-Every telescope has an assembly manual you can download, and a Teacher Edition for classes and clubs. It has build team roles and lessons to go with the build. Thirty Skyward 200s were built for the RASC Young Galileos program: [Building Thirty Future Astronomers](https://www.tentelescopes.com/post/building-thirty-future-astronomers). To plan a class or club build, or to get a quote, email admin@tentelescopes.com.
+Every telescope has an assembly manual you can download, and a Teacher Edition for classes and clubs. It has build team roles and lessons to go with the build. Thirty Skyward 200s were built for the RASC Young Galileos program: [Building Thirty Future Astronomers](https://www.tentelescopes.com/post/building-thirty-future-astronomers). To plan a class or club build, or to get a quote, start at the [kit order page](https://www.tentelescopes.com/build?utm_source=github&utm_medium=referral&utm_campaign=profile) or email admin@tentelescopes.com.
 
 ## Get involved
 
